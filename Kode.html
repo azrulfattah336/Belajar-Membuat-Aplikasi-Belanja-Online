@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aplikasi Belanja Online</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <div class="container mt-5">
+    <h1 class="text-center mb-4 fade-in fade-delay-1">Aplikasi Belanja Online</h1>
+
+    
+    <div id="welcome-message" class="alert alert-warning text-center fade-in fade-delay-2" role="alert">
+      Selamat datang di situs <strong>Ngemil Aja!</strong> — tempatnya camilan enak, murah, dan cepat pesan!
+    </div>
+
+    <p class="text-center text-muted fade-in fade-delay-3">Pilih produk yang ingin kamu pesan</p>
+    <hr class="garis-pemisah">
+
+    
+    <div class="row" id="produk-list">
+
+      
+      <div class="col-md-4 mb-4 fade-in fade-delay-1">
+        <div class="card h-100">
+          <img src="Gambar/seblak.jpeg" alt="Basreng Pedas" class="card-img-top img-fluid w-75 mx-auto d-block">
+          <div class="card-body text-center">
+            <h5 class="card-title">Basreng Pedas</h5>
+            <p class="card-text">Harga: Rp13.000</p>
+            <input type="number" class="form-control form-control-sm mb-2 qtyInput" 
+                   data-pid="p1" value="1" min="1" style="width:100px; margin:0 auto;">
+            <button class="btn btn-primary" onclick="tambahKeKeranjang('Basreng Pedas', 13000, 'p1')">
+              Tambah ke Keranjang
+            </button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4 mb-4 fade-in fade-delay-2">
+        <div class="card h-100">
+          <img src="Gambar/singkong.jpeg" alt="Keripik Singkong Balado" class="card-img-top img-fluid w-75 mx-auto d-block">
+          <div class="card-body text-center">
+            <h5 class="card-title">Keripik Singkong Balado</h5>
+            <p class="card-text">Harga: Rp10.000</p>
+            <input type="number" class="form-control form-control-sm mb-2 qtyInput" 
+                   data-pid="p2" value="1" min="1" style="width:100px; margin:0 auto;">
+            <button class="btn btn-primary" onclick="tambahKeKeranjang('Keripik Singkong Balado', 10000, 'p2')">
+              Tambah ke Keranjang
+            </button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4 mb-4 fade-in fade-delay-3">
+        <div class="card h-100">
+          <img src="Gambar/kopi.jpeg" alt="Es Kopi Susu Gula Aren" class="card-img-top img-fluid w-75 mx-auto d-block">
+          <div class="card-body text-center">
+            <h5 class="card-title">Es Kopi Susu Gula Aren</h5>
+            <p class="card-text">Harga: Rp15.000</p>
+            <input type="number" class="form-control form-control-sm mb-2 qtyInput" 
+                   data-pid="p3" value="1" min="1" style="width:100px; margin:0 auto;">
+            <button class="btn btn-primary" onclick="tambahKeKeranjang('Es Kopi Susu Gula Aren', 15000, 'p3')">
+              Tambah ke Keranjang
+            </button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4 mb-4 fade-in fade-delay-4">
+        <div class="card h-100">
+          <img src="Gambar/boba.jpeg" alt="Teh Boba Brown Sugar" class="card-img-top img-fluid w-75 mx-auto d-block">
+          <div class="card-body text-center">
+            <h5 class="card-title">Teh Boba Brown Sugar</h5>
+            <p class="card-text">Harga: Rp20.000</p>
+            <input type="number" class="form-control form-control-sm mb-2 qtyInput" 
+                   data-pid="p4" value="1" min="1" style="width:100px; margin:0 auto;">
+            <button class="btn btn-primary" onclick="tambahKeKeranjang('Teh Boba Brown Sugar', 20000, 'p4')">
+              Tambah ke Keranjang
+            </button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4 mb-4 fade-in fade-delay-5">
+        <div class="card h-100">
+          <img src="Gambar/donat.jpeg" alt="Donat Mini Cokelat" class="card-img-top img-fluid w-75 mx-auto d-block">
+          <div class="card-body text-center">
+            <h5 class="card-title">Donat Mini Cokelat</h5>
+            <p class="card-text">Harga: Rp13.000</p>
+            <input type="number" class="form-control form-control-sm mb-2 qtyInput" 
+                   data-pid="p5" value="1" min="1" style="width:100px; margin:0 auto;">
+            <button class="btn btn-primary" onclick="tambahKeKeranjang('Donat Mini Cokelat', 13000, 'p5')">
+              Tambah ke Keranjang
+            </button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-4 mb-4 fade-in fade-delay-6">
+        <div class="card h-100">
+          <img src="Gambar/sosis.jpeg" alt="Roti Sosis Mayo" class="card-img-top img-fluid w-75 mx-auto d-block">
+          <div class="card-body text-center">
+            <h5 class="card-title">Roti Sosis Mayo</h5>
+            <p class="card-text">Harga: Rp100.000</p>
+            <input type="number" class="form-control form-control-sm mb-2 qtyInput" 
+                   data-pid="p6" value="1" min="1" style="width:100px; margin:0 auto;">
+            <button class="btn btn-primary" onclick="tambahKeKeranjang('Roti Sosis Mayo', 100000, 'p6')">
+              Tambah ke Keranjang
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div> 
+
+    
+    <div class="mt-5">
+      <h3 class="text-center">🛒 Keranjang Belanja</h3>
+      <table class="table table-bordered mt-3">
+        <thead class="table-light">
+          <tr>
+            <th>Produk</th>
+            <th>Harga</th>
+            <th>Jumlah</th>
+            <th>Total</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody id="keranjangBody">
+          <tr><td colspan="5" class="text-center text-muted">Belum ada produk di keranjang</td></tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <th colspan="4" class="text-end">Total Belanja:</th>
+            <th id="totalHarga">Rp0</th>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+    <div class="text-center mt-3">
+      <button class="btn btn-success" onclick="checkout()">
+        Checkout Sekarang!
+      </button>
+    </div>
+
+  </div> 
+
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+  <p class="mb-0">© 2025 Ngemil Aja — Camilan Enak, Murah, Cepat Pesan!</p>
+</footer>
+</body>
+</html>
